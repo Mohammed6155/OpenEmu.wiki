@@ -1,6 +1,7 @@
 ![](http://openemu.org/img/controls-prefs.png)
 
 **Take Control**
+
 Up, Up, Down, Down, Left, Right, Left, Right, B, A, Start
 Why restrict yourself to just the keyboard? Although it is not a requirement, OpenEmu is best used with a peripheral gamepad or controller to interact with your games.
 
