@@ -1,3 +1,3 @@
 ![](https://styles.redditmedia.com/t5_2viai/styles/communityIcon_j859iqp6prk01.png?width=256&s=fde0ad738ae75c1cb1f699ab6e7ec7f9323d384f)
 
-This is the Github forked reporsity for OpenEmu help and issues. OpenEmu is about to change the world of video game emulation. For the first time, the "it just works" philosophy now extends to open source video game emulation on the Mac. With OpenEmu, it is easy to add, browse, organize and with a compatible gamepad, play those favorite games (ROMs) you already own.
+This is the Github forked repository for OpenEmu help and issues. OpenEmu is about to change the world of video game emulation. For the first time, the "it just works" philosophy now extends to open source video game emulation on the Mac. With OpenEmu, it is easy to add, browse, organize and with a compatible gamepad, play those favorite games (ROMs) you already own.
